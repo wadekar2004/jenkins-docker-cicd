@@ -1,0 +1,9 @@
+# node modules (if you add node)
+node_modules/
+# python cache
+__pycache__/
+*.pyc
+# OS files
+.DS_Store
+# docker images (local)
+*.tar
